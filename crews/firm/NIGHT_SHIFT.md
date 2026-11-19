@@ -77,7 +77,7 @@ app still loads. Read the exit status directly, not through a pipe.
   the PR is up.
 
 ### 9. Next
-Back to 1. At most **three issues a session** — quality over count.
+Back to 1. There is **no cap on issues per session** — quality over count.
 
 ## Consult Socrates first when…
 
